@@ -1,0 +1,13 @@
+.header {
+    display: flex;
+    padding: 10px;
+    background-color: #1f2937;
+    color: white;
+    justify-content: space-around;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
